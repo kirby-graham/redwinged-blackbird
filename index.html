@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Red-winged Blackbird Field Guide</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+
+<!-- SOUND GATE -->
+<div id="sound-gate">
+  <div id="sound-gate-inner">
+    <p id="sound-gate-label">— listen —</p>
+    <button id="sound-btn" aria-label="Play blackbird call">&#9654;</button>
+    <p id="sound-gate-sub">click to hear it before you see it</p>
+  </div>
+</div>
+
+<!-- PERSISTENT SOUND FAB (appears after gate dismissed) -->
+<div id="sound-fab" aria-label="Replay blackbird call">
+  <button id="fab-btn" title="Replay call">&#9654;</button>
+</div>
+
+<audio id="bird-call" preload="auto"></audio>
+
+<!-- HERO -->
+<section id="hero">
+  <div id="bird">
+<pre id="ascii-bird">
+        .
+       /|\
+      / | \
+  ---'  |  '---
+   \    |    /
+    \   |   /
+     \  |  /
+  ~~~~\~|~/~~~~
+   ~~ _\|/_ ~~
+     (  o  )
+    /|     |\
+   / |     | \
+      \   /
+       \ /
+        V
+</pre>
+  </div>
+  <h1>Red-winged Blackbird</h1>
+  <p class="subtitle"><em>Agelaius phoeniceus</em></p>
+  <div id="scroll-hint">
+    <span>scroll to read</span>
+    <div id="scroll-arrow">&#8595;</div>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<section class="content">
+
+  <div class="panel">
+    <h2>Appearance</h2>
+    <p>
+      The male red-winged blackbird is matte, absorbing light rather than reflecting it,
+      so that in shadow it nearly disappears into the cattail stems. What interrupts it is the epaulet:
+      a hard red, edged in a thin band of pale yellow, positioned like a rank insignia on the
+      wing's fold. The patch is not always visible. When the bird is still, the feathers close over it
+      and it becomes just another black shape.
+    </p>
+    <p>
+      In flight the wings open fast and flat, the red appearing suddenly with each wingbeat. The bill is sharply conical, the tail relatively short.
+      Its movement is abrupt and declarative: short bursts of speed, hard landings, rigid perches on stems
+      that sway under its weight. I heard the call before the bird. It is a loud, high-pitched trill, metallic
+      and carrying. I then saw it at the edge of the water, darting among the trees before landing in the reeds.
+    </p>
+    <img src="images/blackbird1.jpg" class="field-img">
+  </div>
+
+  <div class="panel">
+    <h2>Habitat</h2>
+    <p>
+      Found along the North Lagoon in Jackson Park, the bird occupies the wetland edge where cattails,
+      phragmites, and sedge grasses create a vertical wall of cover. It perches at mid-height on stems
+      that give it sightlines over open water while remaining partially screened. It does not venture
+      far into upland areas; it needs the interface between water and dense emergent vegetation.
+    </p>
+    <p>
+      This lagoon is not a lake remnant or a restored wetland—instead it's an engineered water feature,
+      fed by a combination of Lake Michigan intake and stormwater runoff from the surrounding
+      parkway and neighborhoods. The blackbird nests in plants in that sediment.
+    </p>
+    <img src="images/habitat.jpg" class="field-img">
+  </div>
+
+  <div class="panel">
+    <h2>Diet &amp; Predation</h2>
+    <p>
+      During breeding season the diet shifts toward invertebrates: midges, beetles, caterpillars,
+      and aquatic larvae from stems and shallow water surfaces. Outside of breeding, the bird
+      is largely granivorous—foraging in open fields and disturbed ground for seeds, including agricultural
+      grains when available. At the lagoon, it moves between the reed edge and the open grass of the park
+      in short foraging arcs.
+    </p>
+    <p>
+      Predators include Cooper's hawks and sharp-shinned hawks, which hunt the open corridors above
+      the water. Nest predators like raccoons, common grackles, American crows are all present in
+      Jackson Park in elevated densities typical of urban parks, and nest failure rates here are
+      likely higher than in less disturbed wetlands. The blackbird exhibits aggressive territorial behavior like
+      the dive-bombing of much larger birds and constant calling. This is likely in part a response to this predation pressure.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>Jackson Park &amp; the Columbian Exposition</h2>
+    <p>
+      The lagoon the blackbird flew over is a surviving fragment of the
+      waterway system designed by Frederick Law Olmsted for the 1893 World's Columbian Exposition.
+      The exposition occupied this stretch of South Side lakefront for six months, drawing
+      twenty-seven million visitors to a constructed city of white plaster buildings called
+      the "White City" built on fill dredged from Lake Michigan and laid over marshland.
+      When the fair ended, most of the buildings burned or were demolished.
+    </p>
+    <p>
+      Lisa Robertson's work reads the landscape as a palimpsest: the exposition's
+      transformation of the lakefront, the subsequent history of the park as a racialized space, and
+      the ongoing Obama Presidential Center construction at its edge. All of these are present
+      at the same time, layered into the same ground.
+      Tsing et al. situate this site within what they call the Patchy Anthropocene:
+      not a homogeneous global condition but a texture of local damage, local adaptation,
+      local survival—sites where the human reorganization of land and water has created
+      new ecological niches that certain species have moved into.
+    </p>
+    <p>
+      The red-winged blackbird is one of those species. It does not require intact marsh.
+      It requires the <em>edge</em> between water and vegetation, which engineered landscapes
+      reliably produce. The North Lagoon gives it that edge in a form stabilized by
+      stone rip-rap, fed by Chicago's water intake infrastructure, and surrounded by
+      maintained parkland that limits succession. The bird thriving here is not an
+      indication that the site is healthy in any baseline sense. It is an indication
+      that the site has reached a particular kind of disturbed stability—one that
+      some animals can use and others cannot.
+    </p>
+    <p>
+      When it flew around the lagoon's edge, calling before it was visible,
+      it was moving through a landscape whose current shape is a direct consequence of
+      a nineteenth-century imperial spectacle, a century of urban disinvestment,
+      and a water management system that links this shallow ornamental pond to
+      the largest surface freshwater system on the planet.
+      The call was loud and it carried across the water.
+      The bird did not pause.
+    </p>
+  </div>
+
+  <!-- MAP PANEL -->
+  <div class="panel" id="map-panel">
+    <h2>Site: Jackson Park, Chicago</h2>
+    <p class="map-desc">The same ground, three moments. Toggle the layers to move between them.</p>
+    <div id="map-layer-btns">
+      <button class="map-btn active" data-layer="current">Now</button>
+      <button class="map-btn" data-layer="satellite">Satellite</button>
+      <button class="map-btn" data-layer="exposition">1893 Exposition</button>
+    </div>
+    <div id="map"></div>
+    <p id="map-caption" class="map-caption">Current — OpenStreetMap / CARTO</p>
+  </div>
+
+  <div class="panel">
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://www.allaboutbirds.org/guide/Red-winged_Blackbird/">All About Birds — Red-winged Blackbird, Cornell Lab of Ornithology</a></li>
+      <li><a href=”https://davidbuuck.com/barge/buried-treasure-island/”>Lisa Robertson, “Site Report: New Brighton Park”</a></li>
+      <li>David Buuck and BARGE/Bay Area Research Group in Enviro-Aesthetics, <em>Buried Treasure Island: A Detour of the Future</em></li>
+      <li><a href=”https://www.sup.org/books/anthropology/field-guide-patchy-anthropocene/excerpt/introduction”>Anna Lowenhaupt Tsing, Jennifer Deger, Alder Keleman Saxena, and Feifei Zhou, introduction to <em>Field Guide to the Patchy Anthropocene: The New Nature</em></a></li>
+      <li>Personal field observation, North Lagoon, Jackson Park</li>
+      <li>Bird call: xeno-canto.org (live via API)</li>
+      <li>1893 map: <em>Plan of the World's Columbian Exposition</em>, public domain via Wikimedia Commons</li>
+    </ul>
+  </div>
+
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
